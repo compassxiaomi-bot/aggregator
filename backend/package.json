@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "axios": "^1.13.1",
+    "body-parser": "^2.2.0",
+    "express": "^5.1.0",
+    "i18n": "^0.15.3",
+    "mongoose": "^8.19.2",
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "scripts": {
+    "test": "mocha --timeout 10000 --exit"
+  },
+  "devDependencies": {
+    "chai": "^6.2.0",
+    "chai-http": "^5.1.2",
+    "mocha": "^11.7.4",
+    "supertest": "^7.1.4"
+  }
+}
